@@ -1,0 +1,133 @@
+{
+  "spec": {
+    "network": "stellar-testnet",
+    "payer": "GC3UVOM47SRBUZVZBJRZGYKPGR6KOA6PPVE6YWNKZQKCE66UHTGCMAAT",
+    "merchant": "GA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUNLB",
+    "invoices": [
+      {
+        "ref": "audio",
+        "id": "9007199254740992",
+        "address": "MA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUABAAAAAAAAAABYEM",
+        "amount": "2.5000000"
+      },
+      {
+        "ref": "captions",
+        "id": "9007199254740993",
+        "address": "MA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUABAAAAAAAAAAFIVM",
+        "amount": "2.5000000"
+      },
+      {
+        "ref": "thumbnail",
+        "id": "9007199254740994",
+        "address": "MA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUABAAAAAAAAAAIZGM",
+        "amount": "2.5000000"
+      }
+    ],
+    "hashes": [
+      "ad6bf8d658d6587772edef629d25fcae51e49937ae6a4492051fcea18ab20ba3",
+      "7bf1b2a0baac7777f00aa91ab5cceecfdfa73fbefafdc29821a91fd33b1edbfd"
+    ]
+  },
+  "transactions": [
+    {
+      "tx": {
+        "hash": "ad6bf8d658d6587772edef629d25fcae51e49937ae6a4492051fcea18ab20ba3",
+        "successful": true,
+        "ledger": 6492732,
+        "created_at": "2026-12-28T19:48:41Z",
+        "operation_count": 5,
+        "source_account": "GC3UVOM47SRBUZVZBJRZGYKPGR6KOA6PPVE6YWNKZQKCE66UHTGCMAAT"
+      },
+      "ops": [
+        {
+          "id": "27886071601741825",
+          "transaction_hash": "ad6bf8d658d6587772edef629d25fcae51e49937ae6a4492051fcea18ab20ba3",
+          "transaction_successful": true,
+          "type": "create_account"
+        },
+        {
+          "id": "27886071601741826",
+          "transaction_hash": "ad6bf8d658d6587772edef629d25fcae51e49937ae6a4492051fcea18ab20ba3",
+          "transaction_successful": true,
+          "type": "payment",
+          "from": "GC3UVOM47SRBUZVZBJRZGYKPGR6KOA6PPVE6YWNKZQKCE66UHTGCMAAT",
+          "to": "GA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUNLB",
+          "to_muxed": "MA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUABAAAAAAAAAABYEM",
+          "to_muxed_id": "9007199254740992",
+          "asset_type": "native",
+          "amount": "2.5000000"
+        },
+        {
+          "id": "27886071601741827",
+          "transaction_hash": "ad6bf8d658d6587772edef629d25fcae51e49937ae6a4492051fcea18ab20ba3",
+          "transaction_successful": true,
+          "type": "payment",
+          "from": "GC3UVOM47SRBUZVZBJRZGYKPGR6KOA6PPVE6YWNKZQKCE66UHTGCMAAT",
+          "to": "GA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUNLB",
+          "to_muxed": "MA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUABAAAAAAAAAAFIVM",
+          "to_muxed_id": "9007199254740993",
+          "asset_type": "native",
+          "amount": "2.5000000"
+        },
+        {
+          "id": "27886071601741828",
+          "transaction_hash": "ad6bf8d658d6587772edef629d25fcae51e49937ae6a4492051fcea18ab20ba3",
+          "transaction_successful": true,
+          "type": "payment",
+          "from": "GC3UVOM47SRBUZVZBJRZGYKPGR6KOA6PPVE6YWNKZQKCE66UHTGCMAAT",
+          "to": "GA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUNLB",
+          "asset_type": "native",
+          "amount": "2.5000000"
+        },
+        {
+          "id": "27886071601741829",
+          "transaction_hash": "ad6bf8d658d6587772edef629d25fcae51e49937ae6a4492051fcea18ab20ba3",
+          "transaction_successful": true,
+          "type": "payment",
+          "from": "GC3UVOM47SRBUZVZBJRZGYKPGR6KOA6PPVE6YWNKZQKCE66UHTGCMAAT",
+          "to": "GA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUNLB",
+          "to_muxed": "MA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUABAAAAAAAAAAIZGM",
+          "to_muxed_id": "9007199254740994",
+          "asset_type": "native",
+          "amount": "2.4999999"
+        }
+      ]
+    },
+    {
+      "tx": {
+        "hash": "7bf1b2a0baac7777f00aa91ab5cceecfdfa73fbefafdc29821a91fd33b1edbfd",
+        "successful": true,
+        "ledger": 6492733,
+        "created_at": "2026-12-28T19:48:46Z",
+        "operation_count": 2,
+        "source_account": "GC3UVOM47SRBUZVZBJRZGYKPGR6KOA6PPVE6YWNKZQKCE66UHTGCMAAT"
+      },
+      "ops": [
+        {
+          "id": "27886075896700929",
+          "transaction_hash": "7bf1b2a0baac7777f00aa91ab5cceecfdfa73fbefafdc29821a91fd33b1edbfd",
+          "transaction_successful": true,
+          "type": "payment",
+          "from": "GC3UVOM47SRBUZVZBJRZGYKPGR6KOA6PPVE6YWNKZQKCE66UHTGCMAAT",
+          "to": "GA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUNLB",
+          "to_muxed": "MA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUABAAAAAAAAAABYEM",
+          "to_muxed_id": "9007199254740992",
+          "asset_type": "native",
+          "amount": "2.5000000"
+        },
+        {
+          "id": "27886075896700930",
+          "transaction_hash": "7bf1b2a0baac7777f00aa91ab5cceecfdfa73fbefafdc29821a91fd33b1edbfd",
+          "transaction_successful": true,
+          "type": "payment",
+          "from": "GC3UVOM47SRBUZVZBJRZGYKPGR6KOA6PPVE6YWNKZQKCE66UHTGCMAAT",
+          "to": "GA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUNLB",
+          "to_muxed": "MA7FMFU72KYW35BCLVAUABY3EEQLPCPOKQLPGDOXTYGDEJ4KRKDPUABAAAAAAAAAAIZGM",
+          "to_muxed_id": "9007199254740994",
+          "asset_type": "native",
+          "amount": "2.5000000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+trial-*/
+recover.mjs
+receipts/
+.env*
+*.log
+.DS_Store

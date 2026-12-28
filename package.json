@@ -1,0 +1,20 @@
+{
+  "name": "twinproof",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node demo.mjs",
+    "test": "node --test test.mjs",
+    "issue": "node issue.mjs",
+    "preview": "node preview.mjs",
+    "offline": "node demo.mjs --offline"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.5.0"
+  },
+  "license": "MIT"
+}
