@@ -2,6 +2,10 @@
 
 **One hash. Two paid jobs.** An open-source Stellar testnet reconciliation lab for freelance studios and agent marketplaces. A client batches several equal-price jobs into one transaction. Should the studio release the audio, captions and thumbnail? Try to answer using only the transaction total.
 
+[Try the interactive case](https://vitorhrds2.github.io/twinproof/) · [Watch the 39-second walkthrough](https://vitorhrds2.github.io/twinproof/walkthrough.mp4)
+
+The silent walkthrough uses the reconciliation output from the two recorded Stellar testnet transactions. Watch the thumbnail payment miss by one stroop, then compare an extra audio payment with a replay of the same receipt. The animation illustrates the decisions. You can inspect the underlying operation IDs in the interactive case.
+
 [Open the interactive case locally](docs/index.html) by downloading the HTML file and opening it in a browser. No wallet, sign-in, network call or real payment. The page is a generated replay of two transactions we created for Full Orbit. The example studio and orders are fictitious.
 
 ## How to run
@@ -37,4 +41,4 @@ To create fresh evidence optionally run `npm run issue`. It generates disposable
 - Only the supplied batch is reconciled. The payer and merchant come from a trusted manifest, and the API is trusted for public testnet history. No independent consensus verification, chain-wide discovery, issued assets, path payments, Soroban transfers or fee-bump support is claimed.
 - Decisions are recomputed from the full input. A production integration would need durable uniqueness and an atomic fulfillment queue. This tool never moves real funds or releases files. It does not auto-refund, net short payments or combine transfers.
 - Public testnet evidence may expire. [Stellar test network guidance](https://developers.stellar.org/docs/networks/index). Only public addresses and transaction information are in the sample.
-- Built during Stellar Hacks Full Orbit with substantial OpenAI Codex assistance including design, code, documentation, testing and the testnet demonstration. No customer data. MIT license.
+- Built during Stellar Hacks Full Orbit with substantial OpenAI Codex assistance including design, code, documentation, testing, the animated walkthrough and the testnet demonstration. No customer data. MIT license.
